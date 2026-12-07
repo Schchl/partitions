@@ -266,7 +266,7 @@ const SCORES = [
   composer: "?",
   group: "Orchestre",
   pdf: "scores/Jingle-bell-Rock-Cor_en_Fa.pdf",
-  mp3: "audio/JJingle_bell_Rock.mp3"
+  mp3: "audio/Jingle-bell_Rock2026.mp3"
   },
   {
   title: "Waloyo Yamoni",
@@ -278,6 +278,27 @@ const SCORES = [
     { label: "Cor 2", pdf: "scores/waloyo-yamoni-Cor2.pdf" }
   ],
   mp3: "audio/waloyo-yamoni.mp3"
+  },
+  {
+  title: "Frosty the Snowman",
+  composer: "?",
+  group: "Orchestre",
+  pdf: "scores/Frosty-the-Snowman-Cor_en_Fa.pdf",
+  mp3: "audio/Frosty-the-Snowman.mp3"
+  },
+  {
+  title: "Santa Claus is Coming to Town",
+  composer: "?",
+  group: "Orchestre",
+  pdf: "scores/Santa-Claus-is-coming-to-town-Cor_en_Fa.pdf",
+  mp3: "audio/Santa_Claus_is_coming_to_town.mp3"
+  },
+  {
+  title: "We Wish You a Merry Christmas",
+  composer: "?",
+  group: "Orchestre",
+  pdf: "scores/We-Wish-You-A-Merry-Christmass-Horn_in_F_1_&_3.pdf",
+  mp3: "audio/We-Wish-You-A-Merry-Christmass.mp3"
   },
 ];
 
