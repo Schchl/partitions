@@ -147,13 +147,6 @@ const SCORES = [
     mp3: null
   },
   {
-    title: "Bella Ciao",
-    composer: "?",
-    group: "Loisirs",
-    pdf: "scores/Bella-Ciao.pdf",
-    mp3: null
-  },
-  {
     title: "Pokemon",
     composer: "?",
     group: "Loisirs",
